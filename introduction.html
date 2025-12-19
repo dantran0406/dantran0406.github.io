@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP1 - TRAN Khanh Dan</title>
+    <link rel="stylesheet" href="mainnav.css">
+    <link rel="stylesheet" href="style1.css">
+    <script defer src="mainnav.js"></script>      
+</head>
+<body>
+    <header>
+        <h1>En-tête</h1>
+    </header>
+    <!-- Header demandé, à la racine du body -->
+  <header id="mainnav" aria-label="Navigation principale">
+    <!-- aria-label offre une description accessible du bloc de navigation
+    Les attributs ARIA (Accessible Rich Internet Applications) donnent aux lecteurs d’écran et autres outils d’accessibilité des infos que le HTML seul ne fournit pas toujours : rôle d’un élément, état (ouvert, désactivé…), relations entre composants. 
+    -->
+    <div class="mainnav__inner">
+      <div class="mainnav__title" aria-label="Identité">
+        TRAN/ Khanh Dan / 82505348
+      </div>
+
+      <button
+        class="mainnav__burger"
+        type="button"
+        aria-label="Ouvrir le menu"
+        aria-controls="mainnav-drawer"
+        aria-expanded="false"
+      >
+        <!-- aria-controls & aria-expanded pilotent l'état du menu burger -->
+        <span class="mainnav__burgerBars" aria-hidden="true">
+          <span class="mainnav__bar"></span>
+          <span class="mainnav__bar"></span>
+          <span class="mainnav__bar"></span>
+        </span>
+      </button>
+    </div>
+
+    <!-- Overlay + volet -->
+    <!-- data-mainnav-close + hidden servent au pilotage JS & à l'accessibilité -->
+    <div class="mainnav__overlay" data-mainnav-close tabindex="-1" hidden></div>
+
+    <aside
+      id="mainnav-drawer"
+      class="mainnav__drawer"
+      aria-label="Menu"
+      aria-hidden="true"
+      hidden
+    >
+      <!-- L'élément aside moderne héberge le tiroir de navigation -->
+      <div class="mainnav__drawerHeader">
+        <div class="mainnav__drawerTitle">Menu</div>
+        <button class="mainnav__close" type="button" aria-label="Fermer le menu" data-mainnav-close>
+          ✕
+        </button>
+      </div>
+
+      <nav class="mainnav__menu" aria-label="Liens">
+        <a class="mainnav__link" href="./introduction.html">Introduction</a>
+        <a class="mainnav__link" href="galerie.html">Galerie</a>
+        <a class="mainnav__link" href="index.html">Conclusion</a>
+      </nav>
+
+      <div class="mainnav__drawerFooter">
+        <small>Navigation demo</small>
+      </div>
+    </aside>
+  </header>
+    </div>
+    <section class="page">
+    <nav class="gauche">
+        <h3>menu gauche</h3>
+        <ul>
+            <li><a href="#">lien 1</a></li>
+            <li><a href="#">lien 2</a></li>
+            <li><a href="#">lien 3</a></li>
+            <li><a href="#">lien 4</a></li>
+            <li><a href="#">lien 5</a></li>
+        </ul> 
+    </nav>
+    <main>
+        <h2>contenu central</h2>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+        It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).</p>
+    </main>
+
+    <nav class="droite">
+        <h3>menu droite</h3>
+        <ul>
+            <li><a href="#">lien 1</a></li>
+            <li><a href="#">lien 2</a></li>
+            <li><a href="#">lien 3</a></li>
+            <li><a href="#">lien 4</a></li>
+            <li><a href="#">lien 5</a></li>
+        </ul> 
+    </nav>
+
+    </section>
+    <footer>
+        <p>footer</p>
+    </footer>
+</body>
+</html>

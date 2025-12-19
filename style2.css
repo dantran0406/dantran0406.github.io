@@ -1,0 +1,35 @@
+body {
+    background-image: url('./bg.png');
+    margin: 10px;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    font-size: 30px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+}
+
+
+section.poete {
+    border: 1px solid;
+    border-color: rgb(208, 202, 202);
+    background-color: white;
+    max-width: 500px;
+    font-style: italic;
+    text-align: center;
+    padding: 0px 30px;
+}
+ 
+section p:first-child::first-letter {
+    font-size: 30px;
+    font-weight: bold;
+    line-height: 1;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
